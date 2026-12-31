@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090f23"/><stop offset="1" stop-color="#1a2350"/></linearGradient>
+    <radialGradient id="g1" cx="12%" cy="0%" r="70%"><stop offset="0" stop-color="#ff8b5c" stop-opacity=".38"/><stop offset="1" stop-color="#ff8b5c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="92%" cy="8%" r="62%"><stop offset="0" stop-color="#6f7dff" stop-opacity=".45"/><stop offset="1" stop-color="#6f7dff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <circle cx="1020" cy="120" r="8" fill="#ffd47a" opacity=".85"/>
+  <circle cx="1100" cy="210" r="4" fill="#9fb2ff" opacity=".85"/>
+  <rect x="72" y="70" width="210" height="44" rx="22" fill="#ffd47a"/>
+  <text x="177" y="99" text-anchor="middle" font-family="Microsoft YaHei,PingFang SC,Noto Sans SC,sans-serif" font-size="19" font-weight="700" fill="#2a1a05">在线试玩 · 6 款全开放</text>
+  <text x="72" y="205" font-family="Microsoft YaHei,PingFang SC,Noto Sans SC,sans-serif" font-size="80" font-weight="800" fill="#fff6e6">2027 跨年派对游戏盒</text>
+  <text x="76" y="267" font-family="Microsoft YaHei,PingFang SC,Noto Sans SC,sans-serif" font-size="28" fill="#b9c4e6">6 款互动小游戏 · 打开就能玩 · 手机电脑都能用</text>
+  <g font-family="Microsoft YaHei,PingFang SC,Noto Sans SC,sans-serif" font-size="25" font-weight="700" fill="#fff6e6">
+    <rect x="74" y="322" width="238" height="58" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffcf6e" stroke-opacity=".35"/><text x="193" y="358" text-anchor="middle">看字说颜色</text>
+    <rect x="326" y="322" width="215" height="58" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffcf6e" stroke-opacity=".35"/><text x="433" y="358" text-anchor="middle">正话反说</text>
+    <rect x="555" y="322" width="215" height="58" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffcf6e" stroke-opacity=".35"/><text x="662" y="358" text-anchor="middle">表情猜词</text>
+    <rect x="784" y="322" width="215" height="58" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffcf6e" stroke-opacity=".35"/><text x="891" y="358" text-anchor="middle">数字猜数</text>
+    <rect x="74" y="394" width="238" height="58" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffcf6e" stroke-opacity=".35"/><text x="193" y="430" text-anchor="middle">十秒挑战</text>
+    <rect x="326" y="394" width="215" height="58" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffcf6e" stroke-opacity=".35"/><text x="433" y="430" text-anchor="middle">跨年任务签</text>
+  </g>
+  <text x="74" y="548" font-family="Microsoft YaHei,PingFang SC,Noto Sans SC,sans-serif" font-size="24" fill="#ffd47a">朋友聚会 / 家庭跨年 / 小型团建</text>
+  <text x="1128" y="548" text-anchor="end" font-family="Microsoft YaHei,PingFang SC,Noto Sans SC,sans-serif" font-size="23" fill="#b9c4e6">chaochester0703.github.io/party/</text>
+</svg>
