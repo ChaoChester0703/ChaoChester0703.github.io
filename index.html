@@ -5,6 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小卷云的小屋 · 超超创意站</title>
 <meta name="description" content="小卷云的小屋：云朵小羊「小卷云」的日常表情包与睡前小游戏。原创、轻量、无广告。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#FFF8EB">
+<link rel="canonical" href="https://chaochester0703.github.io/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小卷云的小屋">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="小卷云的小屋 · 超超创意站">
+<meta property="og:description" content="小卷云的小屋：云朵小羊「小卷云」的日常表情包与睡前小游戏。原创、轻量、无广告。">
+<meta property="og:url" content="https://chaochester0703.github.io/">
+<meta property="og:image" content="https://chaochester0703.github.io/assets/share_card.svg">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="小卷云的小屋：云朵小羊小卷云与睡前小游戏《晚安收集》">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="小卷云的小屋 · 超超创意站">
+<meta name="twitter:description" content="小卷云的小屋：云朵小羊「小卷云」的日常表情包与睡前小游戏。原创、轻量、无广告。">
+<meta name="twitter:image" content="https://chaochester0703.github.io/assets/share_card.svg">
 <style>
 :root{--cream:#FFF8EB;--paper:#FFFDF7;--brown:#4A3B33;--soft:#7A665B;--coral:#FF7E88;--yellow:#FFD25E;--mint:#72D1B3;--sky:#79C4EC;--line:#EADCCB;--shadow:0 18px 50px rgba(74,59,51,.12);--radius:28px}
 *{box-sizing:border-box}
@@ -35,7 +54,9 @@ h1 span{color:var(--coral)}
 .btn-primary{background:var(--brown);color:#fff;box-shadow:0 6px 0 rgba(74,59,51,.18)}
 .btn-ghost{background:#fff;color:var(--brown)}
 .btn-play{background:var(--yellow);color:#42331C;border-color:var(--yellow);box-shadow:0 6px 0 rgba(0,0,0,.24)}
-.game-cta{margin-top:18px}
+.game-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.btn-share{background:#fff;color:var(--brown);cursor:pointer;padding:12px 20px}
+.share-tip{font-size:13px;font-weight:700;color:#FFE9A8;min-height:1.2em}
 .hero-art{position:relative;background:linear-gradient(145deg,#FFF0C9 0%,#FFE1D5 48%,#DDF4EA 100%);border:1px solid #F2DDC7;border-radius:40px;padding:28px;box-shadow:var(--shadow);min-height:390px;display:grid;place-items:center;overflow:hidden}
 .hero-art::before,.hero-art::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.55);pointer-events:none}
 .hero-art::before{width:150px;height:150px;left:-48px;top:-36px}
@@ -167,7 +188,11 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
           <h2>Cloudy's Goodnight<br>小卷云 · 晚安收集</h2>
           <p>天黑啦，小卷云要把山坡上的 24 盏小灯一盏盏点亮。接住掉落的星星和月亮，躲开小雨滴，用 60 秒把夜空点亮。</p>
           <div class="stats" aria-label="游戏特点"><span class="stat">60 秒一局</span><span class="stat">3 颗爱心</span><span class="stat">24 盏小灯</span><span class="stat">中英双语</span></div>
-          <div class="game-cta"><a class="btn btn-play" href="play/" aria-label="打开小卷云晚安收集网页版试玩">开始试玩 →</a></div>
+          <div class="game-cta">
+            <a class="btn btn-play" href="play/" aria-label="打开小卷云晚安收集网页版试玩">开始试玩 →</a>
+            <button class="btn btn-share" id="sharePlay" type="button">复制试玩链接</button>
+            <span class="share-tip" id="shareTip" role="status" aria-live="polite"></span>
+          </div>
         </div>
         <div class="game-box" aria-label="小游戏夜景互动预览">
           <div class="night-window">
@@ -234,6 +259,10 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
     lamps.children[lit].classList.add('on'); lit++;
     statusEl.textContent='已点亮 '+lit+' / '+MAX+' 盏'+(lit===MAX?' · 夜空点亮啦！':'');
   });
+  var shareBtn=document.getElementById('sharePlay'), shareTip=document.getElementById('shareTip'), shareUrl='https://chaochester0703.github.io/play/', shareTimer=null;
+  function shareDone(){shareTip.textContent='试玩链接已复制'; if(shareTimer) clearTimeout(shareTimer); shareTimer=setTimeout(function(){shareTip.textContent='';},3200);}
+  function shareFallback(){var ta=document.createElement('textarea');ta.value=shareUrl;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);if(ok){shareDone();}else{shareTip.textContent='请手动复制地址栏的试玩链接';}}
+  if(shareBtn){shareBtn.addEventListener('click',function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(shareUrl).then(shareDone,shareFallback);}else{shareFallback();}});}
 })();
 </script>
 </body>
