@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset=".52" stop-color="#FFF4DE"/><stop offset="1" stop-color="#FFE9E1"/></linearGradient>
+    <radialGradient id="glow1" cx=".08" cy=".08" r=".38"><stop offset="0" stop-color="#FFD25E" stop-opacity=".32"/><stop offset="1" stop-color="#FFD25E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx=".94" cy=".92" r=".38"><stop offset="0" stop-color="#72D1B3" stop-opacity=".22"/><stop offset="1" stop-color="#72D1B3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0C9"/><stop offset=".48" stop-color="#FFE1D5"/><stop offset="1" stop-color="#DDF4EA"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#4A3B33" flood-opacity=".16"/></filter>
+    <filter id="pill" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="0" flood-color="#4A3B33" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <rect x="64" y="68" width="312" height="46" rx="23" fill="#FFFFFF" stroke="#EADCCB" stroke-width="1.5"/>
+  <circle cx="90" cy="91" r="5.5" fill="#72D1B3"/>
+  <text x="108" y="98" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="800" fill="#7A665B">超超创意站 · 原创小世界</text>
+
+  <text x="64" y="228" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="92" font-weight="900" letter-spacing="-4" fill="#4A3B33">小卷云<tspan fill="#FF7E88">的小屋</tspan></text>
+  <text x="66" y="298" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="29" font-weight="700" fill="#6B584D">云朵小羊的日常表情包</text>
+  <text x="66" y="340" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="29" font-weight="700" fill="#6B584D">和睡前小游戏，都在这里</text>
+
+  <rect x="64" y="374" width="174" height="48" rx="24" fill="#FFF0D2" stroke="#EADCCB" stroke-width="1.5"/>
+  <text x="151" y="406" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="800" fill="#4A3B33">16 个聊天词</text>
+  <rect x="250" y="374" width="150" height="48" rx="24" fill="#FFE7E4" stroke="#EADCCB" stroke-width="1.5"/>
+  <text x="325" y="406" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="800" fill="#4A3B33">60 秒一局</text>
+  <rect x="412" y="374" width="150" height="48" rx="24" fill="#E5F7EF" stroke="#EADCCB" stroke-width="1.5"/>
+  <text x="487" y="406" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="800" fill="#4A3B33">24 盏小灯</text>
+
+  <rect x="64" y="458" width="596" height="74" rx="37" fill="#4A3B33" filter="url(#pill)"/>
+  <rect x="73" y="467" width="152" height="56" rx="28" fill="#FFD25E"/>
+  <text x="149" y="503" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="900" fill="#42331C">开始试玩 →</text>
+  <text x="240" y="503" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">chaochester0703.github.io/play/</text>
+  <text x="66" y="572" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="18" font-weight="700" fill="#9A8578" letter-spacing=".3">原创 · 无广告 · 不追踪</text>
+
+  <rect x="720" y="65" width="420" height="500" rx="46" fill="url(#art)" stroke="#F2DDC7" stroke-width="1.5" filter="url(#soft)"/>
+  <circle cx="790" cy="120" r="85" fill="#FFFFFF" fill-opacity=".55"/>
+  <circle cx="1095" cy="520" r="70" fill="#FFFFFF" fill-opacity=".55"/>
+  <text x="760" y="132" font-family="sans-serif" font-size="30" fill="#FFD25E">✦</text>
+  <text x="936" y="132" font-family="sans-serif" font-size="30" fill="#FFD25E">✦</text>
+  <text x="740" y="540" font-family="sans-serif" font-size="18" fill="#FF9AA2">✦</text>
+
+  <g transform="rotate(3 1030 110)">
+    <rect x="972" y="84" width="144" height="46" rx="20" fill="#FFFFFF" stroke="#4A3B33" stroke-width="2"/>
+    <text x="1044" y="114" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="18" font-weight="900" fill="#4A3B33">网页版可试玩</text>
+  </g>
+
+  <g transform="translate(777 88) scale(1.28)"><g transform="translate(-39 -36) scale(1.32)"><ellipse cx="100" cy="163" rx="12" ry="7.5" fill="#FFE4CE" stroke="#4A3B33" stroke-width="5" transform="rotate(0 100 163)" /><ellipse cx="140" cy="163" rx="12" ry="7.5" fill="#FFE4CE" stroke="#4A3B33" stroke-width="5" transform="rotate(0 140 163)" /><ellipse cx="120" cy="125" rx="53" ry="38" fill="#4A3B33" stroke="#4A3B33" stroke-width="10" /><circle cx="85" cy="117" r="23" fill="#4A3B33" stroke="#4A3B33" stroke-width="10" /><circle cx="104" cy="98" r="25" fill="#4A3B33" stroke="#4A3B33" stroke-width="10" /><circle cx="136" cy="96" r="26" fill="#4A3B33" stroke="#4A3B33" stroke-width="10" /><circle cx="157" cy="116" r="22" fill="#4A3B33" stroke="#4A3B33" stroke-width="10" /><ellipse cx="120" cy="121" rx="47" ry="36" fill="#4A3B33" stroke="#4A3B33" stroke-width="10" /><ellipse cx="120" cy="125" rx="53" ry="38" fill="#FFF8EB" /><circle cx="85" cy="117" r="23" fill="#FFF8EB" /><circle cx="104" cy="98" r="25" fill="#FFF8EB" /><circle cx="136" cy="96" r="26" fill="#FFF8EB" /><circle cx="157" cy="116" r="22" fill="#FFF8EB" /><ellipse cx="120" cy="121" rx="47" ry="36" fill="#FFF8EB" /><g><path d="M88 75 C78 61 60 67 62 82 C64 94 78 97 82 87 C84 80 77 76 72 81" fill="none" stroke="#4A3B33" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 75 C78 61 60 67 62 82 C64 94 78 97 82 87 C84 80 77 76 72 81" fill="none" stroke="#E5AE6B" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(240 0) scale(-1 1)"><path d="M88 75 C78 61 60 67 62 82 C64 94 78 97 82 87 C84 80 77 76 72 81" fill="none" stroke="#4A3B33" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 75 C78 61 60 67 62 82 C64 94 78 97 82 87 C84 80 77 76 72 81" fill="none" stroke="#E5AE6B" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" /></g><ellipse cx="68" cy="105" rx="17" ry="10.5" fill="#FFE4CE" stroke="#4A3B33" stroke-width="5" transform="rotate(-14 68 105)" /><ellipse cx="69" cy="106" rx="8.5" ry="4.8" fill="#F7BEC2" transform="rotate(-14 68 105)" /><ellipse cx="172" cy="105" rx="17" ry="10.5" fill="#FFE4CE" stroke="#4A3B33" stroke-width="5" transform="rotate(14 172 105)" /><ellipse cx="171" cy="106" rx="8.5" ry="4.8" fill="#F7BEC2" transform="rotate(14 172 105)" /><ellipse cx="120" cy="102" rx="39" ry="32" fill="#FFE4CE" stroke="#4A3B33" stroke-width="5" /><ellipse cx="88" cy="114" rx="7.8" ry="4.4" fill="#FF9EA8" opacity="0.90"/><ellipse cx="152" cy="114" rx="7.8" ry="4.4" fill="#FF9EA8" opacity="0.90"/><path d="M96 102 Q103 94 110 102" fill="none" stroke="#4A3B33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M130 102 Q137 94 144 102" fill="none" stroke="#4A3B33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="120" cy="110" rx="2.3" ry="1.7" fill="#D88A82" /><path d="M111 117 Q120 112 129 117 Q128 133 120 133 Q112 133 111 117 Z" fill="#7B3E40" stroke="#4A3B33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="120" cy="129" rx="5.5" ry="3.2" fill="#FF9EA8" /><path d="M82 130 Q60 108 51 86" fill="none" stroke="#4A3B33" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" /><path d="M82 130 Q60 108 51 86" fill="none" stroke="#FFE4CE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="84" r="7.8" fill="#FFE4CE" stroke="#4A3B33" stroke-width="4" /><path d="M158 132 Q174 112 179 88" fill="none" stroke="#4A3B33" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" /><path d="M158 132 Q174 112 179 88" fill="none" stroke="#FFE4CE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><circle cx="180" cy="87" r="7.8" fill="#FFE4CE" stroke="#4A3B33" stroke-width="4" /><g transform="translate(188 73) rotate(14) scale(0.48)"><path d="M0 8 C-14 -4 -12 -16 -4 -13 C0 -12 0 -9 0 -7 C0 -9 0 -12 4 -13 C12 -16 14 -4 0 8 Z" fill="#FF7E88" stroke="#4A3B33" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="rotate(-10 44 62)"><polygon points="44.0,56.0 45.6,59.8 49.7,60.1 46.6,62.9 47.5,66.9 44.0,64.8 40.5,66.9 41.4,62.9 38.3,60.1 42.4,59.8" fill="#FFD25E" stroke="#4A3B33" stroke-width="2.2" stroke-linejoin="round"/></g></g></g>
+  <circle cx="803" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="814" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="825" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="836" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="847" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="858" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="869" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="880" cy="430" r="5" fill="#FFD25E" stroke="#FFE9A8" stroke-width="1"/>
+  <circle cx="891" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="902" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="913" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="924" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="935" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="946" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="957" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="968" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="979" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="990" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="1001" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="1012" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="1023" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="1034" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="1045" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="1056" cy="430" r="5" fill="#4A3B33" fill-opacity=".14" stroke="#4A3B33" stroke-opacity=".22" stroke-width="1"/>
+  <text x="930" y="464" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="800" fill="#6B584D">接住星星，点亮今晚的星愿</text>
+</svg>
