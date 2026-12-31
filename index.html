@@ -34,6 +34,8 @@ h1 span{color:var(--coral)}
 .btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .btn-primary{background:var(--brown);color:#fff;box-shadow:0 6px 0 rgba(74,59,51,.18)}
 .btn-ghost{background:#fff;color:var(--brown)}
+.btn-play{background:var(--yellow);color:#42331C;border-color:var(--yellow);box-shadow:0 6px 0 rgba(0,0,0,.24)}
+.game-cta{margin-top:18px}
 .hero-art{position:relative;background:linear-gradient(145deg,#FFF0C9 0%,#FFE1D5 48%,#DDF4EA 100%);border:1px solid #F2DDC7;border-radius:40px;padding:28px;box-shadow:var(--shadow);min-height:390px;display:grid;place-items:center;overflow:hidden}
 .hero-art::before,.hero-art::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.55);pointer-events:none}
 .hero-art::before{width:150px;height:150px;left:-48px;top:-36px}
@@ -165,6 +167,7 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
           <h2>Cloudy's Goodnight<br>小卷云 · 晚安收集</h2>
           <p>天黑啦，小卷云要把山坡上的 24 盏小灯一盏盏点亮。接住掉落的星星和月亮，躲开小雨滴，用 60 秒把夜空点亮。</p>
           <div class="stats" aria-label="游戏特点"><span class="stat">60 秒一局</span><span class="stat">3 颗爱心</span><span class="stat">24 盏小灯</span><span class="stat">中英双语</span></div>
+          <div class="game-cta"><a class="btn btn-play" href="play/" aria-label="打开小卷云晚安收集网页版试玩">开始试玩 →</a></div>
         </div>
         <div class="game-box" aria-label="小游戏夜景互动预览">
           <div class="night-window">
@@ -199,7 +202,7 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
 </main>
 
 <footer>
-  <div class="wrap foot"><span>© 2026 超超创意站 · 小卷云的小屋</span><span>表情包准备中 · 小游戏 v0.1 准备中</span></div>
+  <div class="wrap foot"><span>© 2026 超超创意站 · 小卷云的小屋</span><span>表情包准备中 · 小游戏网页版可试玩</span></div>
 </footer>
 
 <dialog id="lightbox" aria-labelledby="lbTitle">
