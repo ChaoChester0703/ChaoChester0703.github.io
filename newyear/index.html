@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2027 年货预算小算盘｜先定预算，再买年货</title>
-  <meta name="description" content="免费在线的 2027 年货预算小算盘：先定总预算，按 6 类年货记支出，实时算已花、剩余和超支；不用登录，数据只留在当前浏览器。">
+  <meta name="description" content="免费在线的 2027 年货预算小算盘：先定总预算，按 6 类年货记支出，实时算已花、剩余和超支；支持一键复制预算摘要、打印 / 存 PDF；不用登录，数据只留在当前浏览器。">
   <meta name="theme-color" content="#F4EEE1">
   <meta name="robots" content="index, follow">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C64B33'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FFF8EC'%3E%E5%B9%B4%3C/text%3E%3C/svg%3E">
@@ -12,12 +12,12 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="2027 年货预算小算盘｜先定预算，再买年货">
-  <meta property="og:description" content="免费在线算一算：今年年货准备花多少，已经花了多少，还剩多少。">
+  <meta property="og:description" content="免费在线算一算年货预算，已花、还剩、超支一眼看清，还能复制摘要或打印留存。">
   <meta property="og:url" content="https://chaochester0703.github.io/newyear/">
   <meta property="og:image" content="https://chaochester0703.github.io/assets/share_card.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="2027 年货预算小算盘">
-  <meta name="twitter:description" content="先定总预算，再按 6 类年货记支出，实时看已花和剩余。">
+  <meta name="twitter:description" content="先定总预算，再按 6 类年货记支出，实时看已花和剩余，可复制摘要或打印留存。">
   <meta name="twitter:image" content="https://chaochester0703.github.io/assets/share_card.svg">
   <style>
     :root{--paper:#F4EEE1;--card:#FFFDF7;--ink:#1E352E;--soft:#5F6D65;--line:#E3D7C4;--coral:#C64B33;--coral-soft:#FBE4DA;--green:#1F5A4A;--green-soft:#E5F7EF;--gold:#F2C66D;--shadow:0 16px 40px rgba(74,59,51,.08)}
@@ -44,7 +44,7 @@
     .calculator{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:18px;align-items:start}
     .card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:22px}
     .budget-block{background:linear-gradient(135deg,#1E352E 0%,#27483E 100%);color:#FFF8EC;border-radius:28px;padding:24px;position:sticky;top:16px;overflow:hidden}
-    .budget-block::after{content:"";position:absolute;width:160px;height:160px;right:-64px;bottom:-84px;border-radius:50%;background:rgba(242,198,109,.16)}
+    .budget-block::after{content:"";position:absolute;width:160px;height:160px;right:-64px;bottom:-84px;border-radius:50%;background:rgba(242,198,109,.16);pointer-events:none}
     .budget-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
     .budget-top span:first-child{font-size:13px;font-weight:800;opacity:.82}
     .budget-tag{font-size:11px;font-weight:900;letter-spacing:.08em;padding:4px 8px;border-radius:999px;background:rgba(255,248,236,.12);border:1px solid rgba(255,248,236,.2)}
@@ -60,6 +60,13 @@
     .bar{height:9px;background:rgba(255,248,236,.16);border-radius:999px;overflow:hidden;margin-top:16px}
     .bar-fill{height:100%;width:0;background:var(--gold);border-radius:999px;transition:width .35s ease,background .35s ease}
     .budget-msg{margin:10px 0 0;font-size:13px;font-weight:800;min-height:20px;color:#FFF8EC}
+    .budget-actions{display:flex;gap:8px;margin-top:14px;position:relative;z-index:1}
+    .budget-btn{flex:1;min-width:0;border:1px solid rgba(255,248,236,.28);background:rgba(255,248,236,.1);color:#FFF8EC;border-radius:999px;padding:9px 10px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap;transition:transform .15s ease,background .15s ease,border-color .15s ease}
+    .budget-btn:hover{background:rgba(255,248,236,.18);border-color:rgba(255,248,236,.45)}
+    .budget-btn:active{transform:scale(.97)}
+    .budget-btn:focus-visible,.text-btn:focus-visible{outline:3px solid #8BC7B8;outline-offset:3px}
+    .copy-status{margin:6px 0 0;font-size:11px;line-height:1.4;color:#FFF8EC;opacity:.86;min-height:16px;position:relative;z-index:1}
+    .text-btn{border:0;background:none;padding:0;color:var(--coral);font-size:12px;font-weight:900;font-family:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
     .over .bar-fill{background:#FF9D85}
     .over .budget-msg{color:#FFD0C3}
     .form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
@@ -101,6 +108,29 @@
     @media (max-width:520px){.page{padding:12px 12px 28px}.top{padding-bottom:12px}.brand{font-size:14px}.brand-badge{width:31px;height:31px;border-radius:11px}.top-link{font-size:12px;padding:7px 10px}.hero{padding-bottom:16px}.hero-note{padding:15px;border-radius:20px}.card,.budget-block,.cta-block{padding:17px;border-radius:22px}.category-grid{grid-template-columns:1fr}.category{padding:10px}.amount-wrap{flex-basis:96px}.lead{font-size:15px}}
     @media (max-width:340px){.category{gap:8px}.cat-ico{flex-basis:34px;width:34px;height:34px}.amount-wrap{flex-basis:82px}}
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+    @media print{
+      @page{margin:0}
+      body{background:#fff}
+      .page{width:100%;max-width:none;padding:12mm 10mm}
+      .top,.hero-note,.form-head .ghost-btn,.form-tip,.budget-actions,.copy-status,.cta-block,footer{display:none!important}
+      .hero{display:block;padding:0 0 10px}
+      .hero h1{font-size:32px;line-height:1.15}
+      .lead{font-size:13px;margin-top:6px}
+      .calculator{display:grid;grid-template-columns:1.1fr .9fr;gap:12px;align-items:stretch}
+      .category-grid{grid-template-columns:1fr;gap:8px}
+      .card,.budget-block{box-shadow:none;border:1px solid #B9AA95;border-radius:14px;padding:14px;background:#fff!important;color:#1E352E!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .budget-block{position:static}
+      .budget-block::after{display:none}
+      .budget-top span:first-child{opacity:1;color:#1E352E}
+      .budget-tag{background:#F2ECE1;border-color:#D9CDBD;color:#1E352E}
+      .budget-input{color:#1E352E;border-bottom:1px solid #B9AA95;font-size:32px}
+      .stat{background:#F6F1E8;border-color:#D9CDBD}
+      .stat small{opacity:1;color:#4A5B52}
+      .bar{background:#E5DED2}
+      .budget-msg{color:#1E352E}
+      .over .budget-msg{color:#B44731}
+      .category{break-inside:avoid}
+    }
   </style>
 </head>
 <body>
@@ -172,7 +202,7 @@
             <div class="amount-wrap"><span>¥</span><input class="amount" id="c6" data-cat="其他杂项" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="其他杂项预算金额"></div>
           </div>
         </div>
-        <p class="form-tip">提示：金额会按你的输入自动保存；点「清空重算」可从头再来。</p>
+        <p class="form-tip">提示：金额会自动保存；没想好可以<button type="button" class="text-btn" id="demoBtn">先填个示例</button>，或点「清空重算」从头再来。</p>
       </section>
 
       <aside class="budget-block" id="budgetBlock" aria-label="预算汇总">
@@ -184,6 +214,11 @@
         </div>
         <div class="bar" aria-hidden="true"><div class="bar-fill" id="barFill"></div></div>
         <p class="budget-msg" id="msg" aria-live="polite"></p>
+        <div class="budget-actions">
+          <button type="button" class="budget-btn" id="copyBtn">复制预算摘要</button>
+          <button type="button" class="budget-btn" id="printBtn">打印 / 存 PDF</button>
+        </div>
+        <p class="copy-status" id="copyStatus" aria-live="polite"></p>
       </aside>
     </main>
 
@@ -218,6 +253,12 @@
       var msg=document.getElementById('msg');
       var inputs=[].slice.call(document.querySelectorAll('.amount'));
       var resetBtn=document.getElementById('resetBtn');
+      var demoBtn=document.getElementById('demoBtn');
+      var copyBtn=document.getElementById('copyBtn');
+      var printBtn=document.getElementById('printBtn');
+      var copyStatus=document.getElementById('copyStatus');
+      var DEMO=[600,1000,300,650,150,100];
+      var copyTimer=null;
       function money(n){return '¥'+Math.round(n).toLocaleString('zh-CN');}
       function clean(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
       function load(){
@@ -245,7 +286,34 @@
       }
       budgetEl.addEventListener('input',function(){render();save();});
       inputs.forEach(function(el){el.addEventListener('input',function(){render();save();});el.addEventListener('blur',function(){var v=clean(el.value);el.value=v>0?Math.round(v):'';render();save();});});
-      resetBtn.addEventListener('click',function(){budgetEl.value=3000;inputs.forEach(function(el){el.value='';});try{localStorage.removeItem(KEY);}catch(e){}render();save();budgetEl.focus();});
+      function summaryText(){
+        var budget=clean(budgetEl.value),spent=0,lines=['2027 年货预算小算盘'];
+        inputs.forEach(function(el){spent+=clean(el.value);});
+        lines.push('总预算：'+money(budget));
+        lines.push('已安排：'+money(spent));
+        var diff=budget-spent;
+        if(diff<0){lines.push('超出：'+money(-diff));}else{lines.push('还剩：'+money(diff));}
+        var rows=[];inputs.forEach(function(el){var v=clean(el.value);if(v>0){rows.push('· '+el.getAttribute('data-cat')+'：'+money(v));}});
+        if(rows.length){lines.push('');lines=lines.concat(rows);}
+        lines.push('');lines.push('在线算一算：https://chaochester0703.github.io/newyear/');
+        return lines.join('\n');
+      }
+      function legacyCopy(text){
+        var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.left='-9999px';ta.style.top='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);return ok;
+      }
+      function showCopyResult(ok){
+        if(copyTimer){clearTimeout(copyTimer);copyTimer=null;}
+        if(ok){copyBtn.textContent='已复制 ✓';copyStatus.textContent='已复制预算摘要，可以去粘贴给家人了。';copyTimer=setTimeout(function(){copyBtn.textContent='复制预算摘要';copyStatus.textContent='';copyTimer=null;},2600);}
+        else{copyBtn.textContent='复制预算摘要';copyStatus.textContent='复制没成功，请手动选中金额复制。';}
+      }
+      resetBtn.addEventListener('click',function(){budgetEl.value=3000;inputs.forEach(function(el){el.value='';});try{localStorage.removeItem(KEY);}catch(e){}copyStatus.textContent='';render();save();budgetEl.focus();});
+      demoBtn.addEventListener('click',function(){budgetEl.value=3000;inputs.forEach(function(el,i){el.value=DEMO[i];});copyStatus.textContent='';render();save();});
+      copyBtn.addEventListener('click',function(){
+        var text=summaryText();
+        if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){showCopyResult(true);}).catch(function(){showCopyResult(legacyCopy(text));});}
+        else{showCopyResult(legacyCopy(text));}
+      });
+      printBtn.addEventListener('click',function(){window.print();});
       load();render();
     })();
   </script>
