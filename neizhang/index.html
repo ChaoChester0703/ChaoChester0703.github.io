@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>内账月度小算盘｜小微企业内账速算</title>
+  <meta name="description" content="免费在线的内账月度小算盘：填 5 个数，自动分清经营净流入、期末账面余额和待收待付；可复制本月摘要、打印 / 存 PDF，不用登录，数据只保存在当前浏览器。">
+  <meta name="theme-color" content="#F4EEE1">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E352E'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FFF8EC'%3E%E8%B4%A6%3C/text%3E%3C/svg%3E">
+  <link rel="canonical" href="https://chaochester0703.github.io/neizhang/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="内账月度小算盘｜小微企业内账速算">
+  <meta property="og:description" content="填 5 个数，看清这个月赚了多少、账上还剩多少、还有多少钱没收没付。">
+  <meta property="og:url" content="https://chaochester0703.github.io/neizhang/">
+  <meta property="og:image" content="https://chaochester0703.github.io/neizhang/share_card.svg">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="内账月度小算盘：填 5 个数，经营和账面分开算清">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="内账月度小算盘">
+  <meta name="twitter:description" content="填 5 个数，自动分清经营净流入、期末余额和待收待付，可复制摘要或打印。">
+  <meta name="twitter:image" content="https://chaochester0703.github.io/neizhang/share_card.svg">
+  <meta name="twitter:image:alt" content="内账月度小算盘分享卡">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "内账月度小算盘",
+    "url": "https://chaochester0703.github.io/neizhang/",
+    "description": "免费在线的内账月度小算盘：填期初余额和本月收支，自动分清经营净流入、期末账面余额和待收待付；支持复制摘要和打印 / 存 PDF，不用登录，数据只保存在当前浏览器。",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "zh-CN",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+    "featureList": ["月度内账速算", "经营口径与资金口径分开算", "复制本月摘要", "打印 / 存 PDF", "本机浏览器保存数据"]
+  }
+  </script>
+  <style>
+    :root{--paper:#F4EEE1;--card:#FFFDF7;--ink:#1E352E;--soft:#5F6D65;--line:#E3D7C4;--coral:#C64B33;--coral-soft:#FBE4DA;--green:#1F5A4A;--green-soft:#E5F7EF;--gold:#F2C66D;--shadow:0 16px 40px rgba(74,59,51,.08)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 8% 0%,#FCF8EF 0,#F4EEE1 42%,#EFE8DB 100%);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    button,input{font:inherit}
+    .page{width:min(1080px,100%);margin:0 auto;padding:18px 18px 36px}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 2px 18px}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:-.02em;font-size:16px}
+    .brand-badge{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:var(--ink);color:#FFF8EC;font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:700;box-shadow:0 6px 14px rgba(30,53,46,.16)}
+    .top-link{font-size:13px;font-weight:800;text-decoration:none;color:var(--soft);padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,247,.64)}
+    .top-link:hover{border-color:#CDB9A0;color:var(--ink)}
+    .hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,.6fr);gap:18px;align-items:end;padding:8px 2px 20px}
+    .kicker{margin:0 0 8px;font-size:12px;font-weight:900;letter-spacing:.18em;color:var(--coral);text-transform:uppercase}
+    h1{margin:0;font-size:clamp(34px,5.4vw,58px);line-height:1.08;letter-spacing:-.045em;font-weight:900}
+    .lead{margin:14px 0 0;max-width:620px;color:var(--soft);font-size:clamp(15px,1.8vw,18px)}
+    .hero-note{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:18px;border:1px solid var(--line);border-radius:24px;background:rgba(255,253,247,.68)}
+    .hero-note strong{font-size:15px;display:block;margin-bottom:2px}
+    .hero-note p{margin:0;color:var(--soft);font-size:13px}
+    .hero-stamp{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:999px;background:var(--green-soft);color:var(--green);font-weight:900;font-size:12px}
+    .hero-stamp svg{width:16px;height:16px}
+    .calculator{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:start}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:22px}
+    .form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .form-head h2{margin:0;font-size:21px;letter-spacing:-.02em}
+    .form-head p{margin:3px 0 0;color:var(--soft);font-size:13px}
+    .form-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+    .ghost-btn{border:1px solid var(--line);background:#FFF9EE;color:var(--ink);border-radius:999px;padding:7px 11px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap;transition:transform .15s ease,border-color .15s ease,background .15s ease}
+    .ghost-btn:hover{border-color:#CDB9A0;background:#FFF4E0}
+    .ghost-btn:active{transform:scale(.97)}
+    .ghost-btn:focus-visible,.cta:focus-visible,.top-link:focus-visible,.brand:focus-visible,.text-btn:focus-visible{outline:3px solid #8BC7B8;outline-offset:3px}
+    .field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .field-card{border:1px solid var(--line);border-radius:20px;background:#FFFDF8;padding:13px 14px;transition:border-color .18s ease,background .18s ease}
+    .field-card:focus-within{border-color:#D7A98F;background:#FFF9F2}
+    .field-card.wide{grid-column:1 / -1}
+    .field-card.warn{border-color:#D9866D;background:#FFF3EE}
+    .field-top{display:flex;align-items:center;gap:9px;margin-bottom:5px}
+    .field-ico{flex:0 0 32px;width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:var(--green-soft);color:var(--green)}
+    .field-ico svg{width:18px;height:18px}
+    .field-card:nth-child(2) .field-ico{background:#E9F0FB;color:#1F4E79}
+    .field-card:nth-child(3) .field-ico{background:#FFF0D2;color:#7A4D14}
+    .field-copy{min-width:0;flex:1}
+    .field-copy label{display:block;font-size:14px;font-weight:900;line-height:1.25;cursor:pointer}
+    .field-copy small{display:block;color:var(--soft);font-size:11px;line-height:1.3;margin-top:1px}
+    .money-line{display:flex;align-items:baseline;gap:6px;border-bottom:1px solid var(--line);padding:3px 2px 5px}
+    .money-line .yen{font-size:18px;font-weight:900;color:var(--soft)}
+    .money-input{width:100%;min-width:0;border:0;background:transparent;outline:none;text-align:right;font-size:clamp(24px,3.2vw,31px);line-height:1.15;font-weight:900;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums;padding:0}
+    .money-input::-webkit-outer-spin-button,.money-input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+    .money-input[type=number]{-moz-appearance:textfield;appearance:textfield}
+    .sub-field{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;padding-top:8px;border-top:1px dashed var(--line)}
+    .sub-field label{font-size:12px;font-weight:800;color:var(--soft);line-height:1.3;min-width:0}
+    .sub-field label b{color:var(--ink);font-weight:900}
+    .sub-input-wrap{display:flex;align-items:baseline;gap:2px;flex:0 0 112px;border-bottom:1px solid var(--line);padding:1px 2px 2px}
+    .sub-input-wrap span{font-size:11px;color:var(--soft);font-weight:800}
+    .sub-input{width:100%;min-width:0;border:0;background:transparent;outline:none;text-align:right;font-size:15px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums;padding:1px 0}
+    .sub-input::-webkit-outer-spin-button,.sub-input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+    .sub-input[type=number]{-moz-appearance:textfield;appearance:textfield}
+    .form-tip{margin:11px 0 0;color:var(--soft);font-size:12px}
+    .result-panel{background:linear-gradient(135deg,#1E352E 0%,#27483E 100%);color:#FFF8EC;border-radius:28px;padding:23px;position:sticky;top:16px;overflow:hidden;box-shadow:var(--shadow)}
+    .result-panel::after{content:"";position:absolute;width:190px;height:190px;right:-78px;bottom:-105px;border-radius:50%;background:rgba(242,198,109,.15);pointer-events:none}
+    .result-inner{position:relative;z-index:1}
+    .budget-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+    .budget-top span:first-child{font-size:13px;font-weight:800;opacity:.84}
+    .budget-tag{font-size:11px;font-weight:900;letter-spacing:.04em;padding:4px 8px;border-radius:999px;background:rgba(255,248,236,.12);border:1px solid rgba(255,248,236,.2);white-space:nowrap}
+    .metric-label{font-size:12px;font-weight:800;opacity:.72;letter-spacing:.04em}
+    .metric{font-size:clamp(38px,5.4vw,54px);line-height:1.15;font-weight:900;letter-spacing:-.04em;margin:2px 0 3px;font-variant-numeric:tabular-nums;color:var(--gold)}
+    .metric.neg{color:#FFB39E}
+    .metric-sub{font-size:12px;opacity:.76;margin-bottom:14px}
+    .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    .stat{background:rgba(255,248,236,.08);border:1px solid rgba(255,248,236,.13);border-radius:16px;padding:10px 11px;min-width:0}
+    .stat small{display:block;font-size:11px;opacity:.72;margin-bottom:2px}
+    .stat b{font-size:clamp(17px,1.7vw,21px);letter-spacing:-.02em;display:block;line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .calc-line{margin:12px 0 0;padding:9px 10px;border-radius:12px;background:rgba(255,248,236,.07);border:1px solid rgba(255,248,236,.1);font-size:11px;line-height:1.45;opacity:.9;font-variant-numeric:tabular-nums}
+    .result-msg{margin:11px 0 0;font-size:13px;font-weight:800;min-height:20px;color:#FFF8EC;line-height:1.5}
+    .result-actions{display:flex;gap:8px;margin-top:13px}
+    .budget-btn{flex:1;min-width:0;border:1px solid rgba(255,248,236,.28);background:rgba(255,248,236,.1);color:#FFF8EC;border-radius:999px;padding:9px 10px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap;transition:transform .15s ease,background .15s ease,border-color .15s ease}
+    .budget-btn:hover{background:rgba(255,248,236,.18);border-color:rgba(255,248,236,.45)}
+    .budget-btn:active{transform:scale(.97)}
+    .budget-btn:focus-visible{outline:3px solid #8BC7B8;outline-offset:3px}
+    .copy-status{margin:6px 0 0;font-size:11px;line-height:1.4;color:#FFF8EC;opacity:.86;min-height:16px}
+    .cta-block{margin-top:18px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#FFFDF7 0%,#FFF7EA 100%);padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+    .cta-block .kicker{margin-bottom:5px}
+    .cta-block h2{margin:0;font-size:clamp(21px,2.8vw,28px);letter-spacing:-.03em;line-height:1.25;font-weight:900}
+    .cta-block p{margin:8px 0 0;color:var(--soft);font-size:14px;max-width:650px}
+    .features{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+    .features span{font-size:12px;font-weight:800;padding:5px 9px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+    .cta-actions{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:196px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;background:var(--coral);color:#FFF8EC;font-weight:900;padding:12px 16px;border-radius:999px;box-shadow:0 10px 20px rgba(198,75,51,.2);transition:transform .16s ease,box-shadow .16s ease}
+    .cta:hover{transform:translateY(-2px);box-shadow:0 14px 24px rgba(198,75,51,.25)}
+    .cta:active{transform:scale(.985)}
+    .cta-sub{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-size:13px;font-weight:900;color:var(--green);padding:5px 2px}
+    .cta-sub:hover{text-decoration:underline}
+    .cta-note{grid-column:1 / -1;margin:0;color:var(--soft);font-size:11px;line-height:1.45}
+    footer{padding:18px 2px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--soft);font-size:12px}
+    footer a{font-weight:800;color:var(--ink);text-decoration:none}
+    footer a:hover{text-decoration:underline}
+    @media (max-width:860px){.hero{grid-template-columns:1fr;align-items:start}.hero-note{max-width:none}.calculator{grid-template-columns:1fr}.result-panel{position:relative;top:auto}.cta-block{grid-template-columns:1fr}.cta-actions{flex-direction:row;flex-wrap:wrap;min-width:0}.cta{flex:1;min-width:180px}.cta-sub{flex:1;min-width:150px;padding:11px 14px;border:1px solid var(--line);border-radius:999px;background:#FFFDF7}}
+    @media (max-width:560px){.page{padding:12px 12px 28px}.top{padding-bottom:12px}.brand{font-size:14px}.brand-badge{width:31px;height:31px;border-radius:11px}.top-link{font-size:12px;padding:7px 10px}.hero{padding-bottom:16px}.hero-note{padding:15px;border-radius:20px}.card,.result-panel,.cta-block{padding:17px;border-radius:22px}.field-grid{grid-template-columns:1fr}.field-card.wide{grid-column:auto}.field-card{padding:12px}.form-head{flex-wrap:wrap}.form-actions{justify-content:flex-start}.result-actions{flex-direction:column}.budget-btn{padding:11px 12px}.stats{gap:8px}.stat{padding:9px 10px}.lead{font-size:15px}.cta-block h2{font-size:22px}}
+    @media (max-width:350px){.sub-field{flex-wrap:wrap}.sub-input-wrap{flex-basis:100%}.metric{font-size:36px}.stat b{font-size:16px}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+    @media print{
+      @page{margin:0}
+      body{background:#fff}
+      .page{width:100%;max-width:none;padding:12mm 10mm}
+      .top,.hero-note,.form-actions,.form-tip,.result-actions,.copy-status,.cta-block,footer{display:none!important}
+      .hero{display:block;padding:0 0 10px}
+      .hero h1{font-size:31px;line-height:1.15}
+      .lead{font-size:13px;margin-top:6px}
+      .calculator{display:grid;grid-template-columns:1.05fr .95fr;gap:12px;align-items:stretch}
+      .field-grid{grid-template-columns:1fr}
+      .field-card.wide{grid-column:auto}
+      .sub-field{flex-wrap:nowrap}
+      .card,.result-panel{box-shadow:none;border:1px solid #B9AA95;border-radius:14px;padding:14px;background:#fff!important;color:#1E352E!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .result-panel{position:static}
+      .result-panel::after{display:none}
+      .budget-top span:first-child,.metric-label,.metric-sub{opacity:1;color:#1E352E}
+      .budget-tag{background:#F2ECE1;border-color:#D9CDBD;color:#1E352E}
+      .metric{color:#1E352E!important}
+      .stat{background:#F6F1E8;border-color:#D9CDBD}
+      .stat small{opacity:1;color:#4A5B52}
+      .calc-line{background:#F6F1E8;border-color:#D9CDBD;opacity:1;color:#1E352E}
+      .result-msg{color:#1E352E!important}
+      .field-card{break-inside:avoid;background:#fff!important}
+      .field-card.warn{border-color:#B44731;background:#FFF3EE!important}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="../" aria-label="回到小卷云的小屋">
+        <span class="brand-badge" aria-hidden="true">云</span>
+        <span>小卷云的小屋</span>
+      </a>
+      <a class="top-link" href="../store/">逛逛数字小铺 →</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="kicker">Monthly Inner Ledger</p>
+        <h1>内账月度<br>小算盘</h1>
+        <p class="lead">填 5 个数，看清这个月：赚了多少、账上还剩多少、还有多少钱没收没付。</p>
+      </div>
+      <aside class="hero-note" aria-label="使用说明">
+        <span class="hero-stamp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          免费 · 不用登录
+        </span>
+        <div>
+          <strong>3 秒看懂怎么用</strong>
+          <p>先填月初余额和本月收支；结果马上分开算「经营赚了多少」和「账上还剩多少」。数据只保存在当前浏览器。</p>
+        </div>
+      </aside>
+    </section>
+
+    <main class="calculator">
+      <section class="card" aria-labelledby="formTitle">
+        <div class="form-head">
+          <div>
+            <h2 id="formTitle">填这个月的数</h2>
+            <p>填大概金额就行，不用精确到分</p>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="ghost-btn" id="demoBtn">填入示例</button>
+            <button type="button" class="ghost-btn" id="resetBtn">清空重算</button>
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field-card wide" id="openingCard">
+            <div class="field-top">
+              <span class="field-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/><path d="M16 15h2"/></svg></span>
+              <div class="field-copy"><label for="opening">账上期初余额</label><small>这个月刚开始时，账上还有多少钱</small></div>
+            </div>
+            <div class="money-line"><span class="yen">¥</span><input class="money-input" id="opening" type="number" inputmode="decimal" min="0" step="100" placeholder="0" aria-label="账上期初余额"></div>
+          </div>
+
+          <div class="field-card" id="incomeCard">
+            <div class="field-top">
+              <span class="field-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></span>
+              <div class="field-copy"><label for="income">本月收入</label><small>这个月一共赚了多少（含待收）</small></div>
+            </div>
+            <div class="money-line"><span class="yen">¥</span><input class="money-input" id="income" type="number" inputmode="decimal" min="0" step="100" placeholder="0" aria-label="本月收入合计"></div>
+            <div class="sub-field">
+              <label for="receivable">其中<b>还没收到</b>的</label>
+              <div class="sub-input-wrap"><span>¥</span><input class="sub-input" id="receivable" type="number" inputmode="decimal" min="0" step="100" placeholder="0" aria-label="其中待收款"></div>
+            </div>
+          </div>
+
+          <div class="field-card" id="expenseCard">
+            <div class="field-top">
+              <span class="field-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg></span>
+              <div class="field-copy"><label for="expense">本月支出</label><small>这个月一共花了多少（含待付）</small></div>
+            </div>
+            <div class="money-line"><span class="yen">¥</span><input class="money-input" id="expense" type="number" inputmode="decimal" min="0" step="100" placeholder="0" aria-label="本月支出合计"></div>
+            <div class="sub-field">
+              <label for="payable">其中<b>还没付出</b>的</label>
+              <div class="sub-input-wrap"><span>¥</span><input class="sub-input" id="payable" type="number" inputmode="decimal" min="0" step="100" placeholder="0" aria-label="其中待付款"></div>
+            </div>
+          </div>
+        </div>
+        <p class="form-tip">不想自己填？点「填入示例」看一组虚构的小账；算完可以复制摘要或打印留存。</p>
+      </section>
+
+      <aside class="result-panel" id="resultPanel" aria-labelledby="resultTitle">
+        <div class="result-inner">
+          <div class="budget-top"><span id="resultTitle">这个月经营得怎么样</span><span class="budget-tag" id="dataTag">示例数据 · 可直接改</span></div>
+          <div class="metric-label">经营净流入</div>
+          <div class="metric" id="netFlow">¥24,000</div>
+          <div class="metric-sub" id="netFlowSub">收入 − 支出 · 净流入率 26.1%</div>
+          <div class="stats">
+            <div class="stat"><small>期末账面余额</small><b id="endingBalance">¥107,000</b></div>
+            <div class="stat"><small>待收款</small><b id="receivableOut">¥5,000</b></div>
+            <div class="stat"><small>待付款</small><b id="payableOut">¥2,000</b></div>
+            <div class="stat"><small>账上比月初</small><b id="accountChange">+¥21,000</b></div>
+          </div>
+          <div class="calc-line" id="calcLine">期初 ¥86,000 ＋ 已收 ¥87,000 − 已付 ¥66,000</div>
+          <p class="result-msg" id="resultMsg" role="status" aria-live="polite"></p>
+          <div class="result-actions">
+            <button type="button" class="budget-btn" id="copyBtn">复制本月摘要</button>
+            <button type="button" class="budget-btn" id="printBtn">打印 / 存 PDF</button>
+          </div>
+          <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </aside>
+    </main>
+
+    <section class="cta-block" aria-labelledby="ctaTitle">
+      <div>
+        <p class="kicker">Full Excel Version</p>
+        <h2 id="ctaTitle">每月都要算？把整年的账放进一张联动表里</h2>
+        <p>免费小算盘只算一个月的 5 个数。完整版「小微企业内账管理系统」是一套 Excel / WPS 模板：把收支流水、月度汇总、科目分析、账户对账和年度看板串起来，填完日记账自动出结果。</p>
+        <div class="features"><span>7 张工作表</span><span>500 行录入区</span><span>61 笔演示流水</span><span>自动检查</span><span>演示版 + 空白版</span></div>
+      </div>
+      <div class="cta-actions">
+        <a class="cta" href="https://www.goofish.com/item?id=1109059759740" target="_blank" rel="noopener noreferrer">去闲鱼看完整版 ¥3.90 <span aria-hidden="true">→</span></a>
+        <a class="cta-sub" href="../store/">先逛逛数字小铺 →</a>
+      </div>
+      <p class="cta-note">完整版为 Excel / WPS 通用模板，购买与交付在闲鱼站内完成；本页只做免费速算，不收款、不保存你的数据。</p>
+    </section>
+
+    <footer>
+      <span>© 2026 超超创意站 · 小卷云的小屋</span>
+      <span><a href="../">回小屋</a> · <a href="../store/">数字小铺</a> · <a href="../newyear/">年货预算小算盘</a></span>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    var KEY = 'cloudy_neizhang_month_v1';
+    var IDS = ['opening', 'income', 'receivable', 'expense', 'payable'];
+    var SAMPLE = { opening: '86000', income: '92000', receivable: '5000', expense: '68000', payable: '2000' };
+    var el = {};
+    IDS.forEach(function (id) { el[id] = document.getElementById(id); });
+    var netFlow = document.getElementById('netFlow');
+    var netFlowSub = document.getElementById('netFlowSub');
+    var endingBalance = document.getElementById('endingBalance');
+    var receivableOut = document.getElementById('receivableOut');
+    var payableOut = document.getElementById('payableOut');
+    var accountChange = document.getElementById('accountChange');
+    var calcLine = document.getElementById('calcLine');
+    var resultMsg = document.getElementById('resultMsg');
+    var dataTag = document.getElementById('dataTag');
+    var copyBtn = document.getElementById('copyBtn');
+    var printBtn = document.getElementById('printBtn');
+    var copyStatus = document.getElementById('copyStatus');
+    var incomeCard = document.getElementById('incomeCard');
+    var expenseCard = document.getElementById('expenseCard');
+    var mode = 'sample';
+    var copyTimer = null;
+
+    function cents(value) {
+      var n = parseFloat(String(value).replace(/,/g, ''));
+      if (!isFinite(n) || n < 0) return 0;
+      return Math.round(n * 100);
+    }
+    function group(numberText) {
+      var parts = numberText.split('.');
+      parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      return parts.join('.');
+    }
+    function yuan(c) {
+      var abs = Math.abs(c);
+      var hasFraction = abs % 100 !== 0;
+      return '¥' + group((abs / 100).toFixed(hasFraction ? 2 : 0));
+    }
+    function signed(c) {
+      if (c < 0) return '−' + yuan(c);
+      if (c > 0) return '+' + yuan(c);
+      return '¥0';
+    }
+    function plain(c) {
+      if (c < 0) return '−' + yuan(c);
+      return yuan(c);
+    }
+    function readState() {
+      var s = {};
+      IDS.forEach(function (id) { s[id] = el[id].value; });
+      return s;
+    }
+    function writeState(s) {
+      IDS.forEach(function (id) { el[id].value = s[id] == null ? '' : String(s[id]); });
+    }
+    function calc() {
+      var opening = cents(el.opening.value);
+      var income = cents(el.income.value);
+      var expense = cents(el.expense.value);
+      var rawRec = cents(el.receivable.value);
+      var rawPay = cents(el.payable.value);
+      var warnRec = rawRec > income;
+      var warnPay = rawPay > expense;
+      var rec = warnRec ? income : rawRec;
+      var pay = warnPay ? expense : rawPay;
+      var settledIncome = income - rec;
+      var settledExpense = expense - pay;
+      var net = income - expense;
+      var ending = opening + settledIncome - settledExpense;
+      var change = ending - opening;
+      var rate = income > 0 ? net / income * 100 : null;
+      return { opening: opening, income: income, expense: expense, rawRec: rawRec, rawPay: rawPay, rec: rec, pay: pay, warnRec: warnRec, warnPay: warnPay, settledIncome: settledIncome, settledExpense: settledExpense, net: net, ending: ending, change: change, rate: rate };
+    }
+    function summaryText(c) {
+      var lines = [
+        '内账月度小算盘',
+        '期初余额：' + yuan(c.opening),
+        '本月收入：' + yuan(c.income) + '（其中待收 ' + yuan(c.rec) + '）',
+        '本月支出：' + yuan(c.expense) + '（其中待付 ' + yuan(c.pay) + '）',
+        '经营净流入：' + signed(c.net) + (c.rate === null ? '' : '（净流入率 ' + c.rate.toFixed(1) + '%）'),
+        '期末账面余额：' + yuan(c.ending),
+        '账上比月初：' + signed(c.change),
+        '口径：经营 = 收入 − 支出；资金 = 期初 + 已收 − 已付'
+      ];
+      if (c.warnRec) lines.push('⚠ 待收款超过本月收入，已按收入上限计算，请检查。');
+      if (c.warnPay) lines.push('⚠ 待付款超过本月支出，已按支出上限计算，请检查。');
+      lines.push('在线小算盘：https://chaochester0703.github.io/neizhang/');
+      return lines.join('\n');
+    }
+    function update() {
+      var c = calc();
+      var totalInputs = c.opening + c.income + c.expense + c.rawRec + c.rawPay;
+      var blank = totalInputs === 0;
+      netFlow.textContent = blank ? '¥0' : plain(c.net);
+      netFlow.classList.toggle('neg', !blank && c.net < 0);
+      netFlowSub.textContent = c.rate === null ? '收入 − 支出 · 收入为 0 时不算净流入率' : '收入 − 支出 · 净流入率 ' + c.rate.toFixed(1) + '%';
+      endingBalance.textContent = yuan(c.ending);
+      receivableOut.textContent = yuan(c.rec);
+      payableOut.textContent = yuan(c.pay);
+      accountChange.textContent = signed(c.change);
+      calcLine.textContent = '期初 ' + yuan(c.opening) + ' ＋ 已收 ' + yuan(c.settledIncome) + ' − 已付 ' + yuan(c.settledExpense);
+      incomeCard.classList.toggle('warn', c.warnRec);
+      expenseCard.classList.toggle('warn', c.warnPay);
+      var msg = '';
+      if (c.warnRec && c.warnPay) {
+        msg = '待收款和待付款都超过了本月对应金额，已按上限计算，请检查一下。';
+      } else if (c.warnRec) {
+        msg = '待收款比本月收入还多，已按收入上限计算，请检查一下。';
+      } else if (c.warnPay) {
+        msg = '待付款比本月支出还多，已按支出上限计算，请检查一下。';
+      } else if (blank) {
+        msg = '填好左边的 5 个数，右边马上自动算。';
+      } else if (c.net > 0 && c.change < 0) {
+        msg = '经营上有净流入 ' + yuan(c.net) + '，但回款还没到账，账上比月初少了 ' + yuan(c.change) + '。';
+      } else if (c.net > 0) {
+        msg = '这个月经营净流入 ' + yuan(c.net) + '，账上比月初多了 ' + yuan(c.change) + '。';
+      } else if (c.net < 0) {
+        msg = '这个月支出比收入多 ' + yuan(c.net) + '，经营上净流出，看看哪些支出可以往后放。';
+      } else {
+        msg = '这个月收支打平，没有经营净流入。';
+      }
+      if (!blank && !c.warnRec && !c.warnPay && (c.rec > 0 || c.pay > 0)) {
+        msg += ' 还有待收 ' + yuan(c.rec) + '、待付 ' + yuan(c.pay) + '。';
+      }
+      resultMsg.textContent = msg;
+      if (mode === 'sample') dataTag.textContent = '示例数据 · 可直接改';
+      else if (mode === 'demo') dataTag.textContent = '示例数据 · 可直接改';
+      else if (mode === 'blank') dataTag.textContent = '待填写';
+      else if (mode === 'restored') dataTag.textContent = '已恢复上次填写';
+      else dataTag.textContent = '当前填写';
+    }
+    function save() {
+      try { localStorage.setItem(KEY, JSON.stringify({ state: readState(), mode: mode === 'sample' || mode === 'demo' ? 'sample' : mode === 'restored' ? 'restored' : mode })); } catch (e) {}
+    }
+    function setMode(next) {
+      mode = next;
+      update();
+      save();
+    }
+    function flashCopied() {
+      copyBtn.textContent = '已复制 ✓';
+      copyStatus.textContent = '已复制本月摘要';
+      if (copyTimer) clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        copyBtn.textContent = '复制本月摘要';
+        copyStatus.textContent = '';
+      }, 2600);
+    }
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      if (ok) flashCopied();
+      else copyStatus.textContent = '浏览器拦截了复制，请手动选中摘要或打印留存';
+    }
+    function copySummary() {
+      var text = summaryText(calc());
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(flashCopied, function () { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    }
+    IDS.forEach(function (id) {
+      el[id].addEventListener('input', function () {
+        if (mode !== 'edit') { mode = 'edit'; update(); }
+        else { update(); }
+        save();
+      });
+    });
+    document.getElementById('demoBtn').addEventListener('click', function () {
+      writeState(SAMPLE);
+      mode = 'demo';
+      update();
+      save();
+    });
+    document.getElementById('resetBtn').addEventListener('click', function () {
+      writeState({ opening: '', income: '', receivable: '', expense: '', payable: '' });
+      mode = 'blank';
+      update();
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      copyStatus.textContent = '';
+    });
+    copyBtn.addEventListener('click', copySummary);
+    printBtn.addEventListener('click', function () { window.print(); });
+    window.__neizhang = { calc: calc, summary: summaryText, readState: readState };
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (raw) {
+        var saved = JSON.parse(raw);
+        if (saved && saved.state) {
+          writeState(saved.state);
+          mode = 'restored';
+          update();
+          return;
+        }
+      }
+    } catch (e) {}
+    writeState(SAMPLE);
+    mode = 'sample';
+    update();
+  })();
+  </script>
+</body>
+</html>
