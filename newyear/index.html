@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 年货预算小算盘｜先定预算，再买年货</title>
+  <meta name="description" content="免费在线的 2027 年货预算小算盘：先定总预算，按 6 类年货记支出，实时算已花、剩余和超支；不用登录，数据只留在当前浏览器。">
+  <meta name="theme-color" content="#F4EEE1">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C64B33'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FFF8EC'%3E%E5%B9%B4%3C/text%3E%3C/svg%3E">
+  <link rel="canonical" href="https://chaochester0703.github.io/newyear/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="2027 年货预算小算盘｜先定预算，再买年货">
+  <meta property="og:description" content="免费在线算一算：今年年货准备花多少，已经花了多少，还剩多少。">
+  <meta property="og:url" content="https://chaochester0703.github.io/newyear/">
+  <meta property="og:image" content="https://chaochester0703.github.io/assets/share_card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027 年货预算小算盘">
+  <meta name="twitter:description" content="先定总预算，再按 6 类年货记支出，实时看已花和剩余。">
+  <meta name="twitter:image" content="https://chaochester0703.github.io/assets/share_card.svg">
+  <style>
+    :root{--paper:#F4EEE1;--card:#FFFDF7;--ink:#1E352E;--soft:#5F6D65;--line:#E3D7C4;--coral:#C64B33;--coral-soft:#FBE4DA;--green:#1F5A4A;--green-soft:#E5F7EF;--gold:#F2C66D;--shadow:0 16px 40px rgba(74,59,51,.08)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 8% 0%,#FCF8EF 0,#F4EEE1 42%,#EFE8DB 100%);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    button,input{font:inherit}
+    .page{width:min(1040px,100%);margin:0 auto;padding:18px 18px 36px}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 2px 18px}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:-.02em;font-size:16px}
+    .brand-badge{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:var(--ink);color:#FFF8EC;font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:700;box-shadow:0 6px 14px rgba(30,53,46,.16)}
+    .top-link{font-size:13px;font-weight:800;text-decoration:none;color:var(--soft);padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,247,.64)}
+    .top-link:hover{border-color:#CDB9A0;color:var(--ink)}
+    .hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,.6fr);gap:18px;align-items:end;padding:8px 2px 20px}
+    .kicker{margin:0 0 8px;font-size:12px;font-weight:900;letter-spacing:.18em;color:var(--coral);text-transform:uppercase}
+    h1{margin:0;font-size:clamp(34px,5.4vw,58px);line-height:1.08;letter-spacing:-.045em;font-weight:900}
+    .lead{margin:14px 0 0;max-width:620px;color:var(--soft);font-size:clamp(15px,1.8vw,18px)}
+    .hero-note{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:18px;border:1px solid var(--line);border-radius:24px;background:rgba(255,253,247,.68)}
+    .hero-note strong{font-size:15px;display:block;margin-bottom:2px}
+    .hero-note p{margin:0;color:var(--soft);font-size:13px}
+    .hero-stamp{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:999px;background:var(--coral-soft);color:var(--coral);font-weight:900;font-size:12px}
+    .hero-stamp svg{width:16px;height:16px}
+    .calculator{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:18px;align-items:start}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:22px}
+    .budget-block{background:linear-gradient(135deg,#1E352E 0%,#27483E 100%);color:#FFF8EC;border-radius:28px;padding:24px;position:sticky;top:16px;overflow:hidden}
+    .budget-block::after{content:"";position:absolute;width:160px;height:160px;right:-64px;bottom:-84px;border-radius:50%;background:rgba(242,198,109,.16)}
+    .budget-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+    .budget-top span:first-child{font-size:13px;font-weight:800;opacity:.82}
+    .budget-tag{font-size:11px;font-weight:900;letter-spacing:.08em;padding:4px 8px;border-radius:999px;background:rgba(255,248,236,.12);border:1px solid rgba(255,248,236,.2)}
+    .budget-line{display:flex;align-items:baseline;gap:8px;margin:4px 0 12px}
+    .yen{font-size:20px;opacity:.65}
+    .budget-input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(255,248,236,.28);color:#FFF8EC;font-size:clamp(34px,5vw,48px);line-height:1.1;font-weight:900;letter-spacing:-.04em;padding:0 0 6px;outline:none;min-width:0}
+    .budget-input:focus-visible{border-color:var(--gold)}
+    .budget-input::-webkit-outer-spin-button,.budget-input::-webkit-inner-spin-button,.amount::-webkit-outer-spin-button,.amount::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+    .budget-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+    .stat{background:rgba(255,248,236,.08);border:1px solid rgba(255,248,236,.13);border-radius:16px;padding:11px 12px}
+    .stat small{display:block;font-size:11px;opacity:.72;margin-bottom:2px}
+    .stat b{font-size:20px;letter-spacing:-.02em;display:block;line-height:1.25;font-variant-numeric:tabular-nums}
+    .bar{height:9px;background:rgba(255,248,236,.16);border-radius:999px;overflow:hidden;margin-top:16px}
+    .bar-fill{height:100%;width:0;background:var(--gold);border-radius:999px;transition:width .35s ease,background .35s ease}
+    .budget-msg{margin:10px 0 0;font-size:13px;font-weight:800;min-height:20px;color:#FFF8EC}
+    .over .bar-fill{background:#FF9D85}
+    .over .budget-msg{color:#FFD0C3}
+    .form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .form-head h2{margin:0;font-size:21px;letter-spacing:-.02em}
+    .form-head p{margin:3px 0 0;color:var(--soft);font-size:13px}
+    .ghost-btn{border:1px solid var(--line);background:#FFF9EE;color:var(--ink);border-radius:999px;padding:7px 11px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap;transition:transform .15s ease,border-color .15s ease,background .15s ease}
+    .ghost-btn:hover{border-color:#CDB9A0;background:#FFF4E0}
+    .ghost-btn:active{transform:scale(.97)}
+    .ghost-btn:focus-visible,.cta:focus-visible,.top-link:focus-visible,.brand:focus-visible{outline:3px solid #8BC7B8;outline-offset:3px}
+    .category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .category{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--line);border-radius:18px;background:#FFFDF8;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+    .category:focus-within{border-color:#D7A98F;background:#FFF9F2;transform:translateY(-1px)}
+    .cat-ico{flex:0 0 38px;width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:var(--green-soft);color:var(--green)}
+    .cat-ico svg{width:21px;height:21px}
+    .category:nth-child(2n) .cat-ico{background:#FFF0D2;color:#7A4D14}
+    .cat-copy{min-width:0;flex:1}
+    .cat-copy label{display:block;font-size:13px;font-weight:900;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+    .cat-copy small{display:block;font-size:10px;color:var(--soft);line-height:1.25;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .amount-wrap{display:flex;align-items:center;gap:3px;flex:0 0 84px;border-bottom:1px solid var(--line);padding:1px 2px 2px}
+    .amount-wrap span{font-size:12px;color:var(--soft);font-weight:800}
+    .amount{width:100%;min-width:0;border:0;background:transparent;text-align:right;font-size:15px;font-weight:900;color:var(--ink);outline:none;padding:2px 0;font-variant-numeric:tabular-nums}
+    .form-tip{margin:12px 0 0;color:var(--soft);font-size:12px}
+    .cta-block{margin-top:18px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#FFFDF7 0%,#FFF7EA 100%);padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+    .cta-block .kicker{margin-bottom:5px}
+    .cta-block h2{margin:0;font-size:clamp(21px,2.8vw,28px);letter-spacing:-.03em;line-height:1.2}
+    .cta-block p{margin:8px 0 0;color:var(--soft);font-size:14px;max-width:650px}
+    .features{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+    .features span{font-size:12px;font-weight:800;padding:5px 9px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+    .cta-actions{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:190px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;background:var(--coral);color:#FFF8EC;font-weight:900;padding:12px 16px;border-radius:999px;box-shadow:0 10px 20px rgba(198,75,51,.2);transition:transform .16s ease,box-shadow .16s ease}
+    .cta:hover{transform:translateY(-2px);box-shadow:0 14px 24px rgba(198,75,51,.25)}
+    .cta:active{transform:scale(.985)}
+    .cta-sub{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-size:13px;font-weight:900;color:var(--green);padding:5px 2px}
+    .cta-sub:hover{text-decoration:underline}
+    footer{padding:18px 2px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--soft);font-size:12px}
+    footer a{font-weight:800;color:var(--ink);text-decoration:none}
+    footer a:hover{text-decoration:underline}
+    @media (max-width:860px){.hero{grid-template-columns:1fr;align-items:start}.hero-note{max-width:none}.calculator{grid-template-columns:1fr}.budget-block{position:relative;top:auto}.cta-block{grid-template-columns:1fr}.cta-actions{flex-direction:row;flex-wrap:wrap;min-width:0}.cta{flex:1;min-width:170px}.cta-sub{flex:1;min-width:150px;padding:11px 14px;border:1px solid var(--line);border-radius:999px;background:#FFFDF7}}
+    @media (max-width:520px){.page{padding:12px 12px 28px}.top{padding-bottom:12px}.brand{font-size:14px}.brand-badge{width:31px;height:31px;border-radius:11px}.top-link{font-size:12px;padding:7px 10px}.hero{padding-bottom:16px}.hero-note{padding:15px;border-radius:20px}.card,.budget-block,.cta-block{padding:17px;border-radius:22px}.category-grid{grid-template-columns:1fr}.category{padding:10px}.amount-wrap{flex-basis:96px}.lead{font-size:15px}}
+    @media (max-width:340px){.category{gap:8px}.cat-ico{flex-basis:34px;width:34px;height:34px}.amount-wrap{flex-basis:82px}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="../" aria-label="回到小卷云的小屋">
+        <span class="brand-badge" aria-hidden="true">云</span>
+        <span>小卷云的小屋</span>
+      </a>
+      <a class="top-link" href="../store/">逛逛数字小铺 →</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="kicker">2027 New Year Budget</p>
+        <h1>年货预算<br>小算盘</h1>
+        <p class="lead">先定总预算，再按 6 类年货记支出；边买边记，花超了会提醒你。</p>
+      </div>
+      <aside class="hero-note" aria-label="使用说明">
+        <span class="hero-stamp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 8h14M7 8l-2 5a3 3 0 0 0 4 0L7 8M17 8l-2 5a3 3 0 0 0 4 0l-2-5"/></svg>
+          免费 · 不用登录
+        </span>
+        <div>
+          <strong>3 秒看懂怎么用</strong>
+          <p>填好总预算，在下面 6 个格子里填大概要花多少钱，右边马上算出已花和剩余。数据只保存在当前浏览器。</p>
+        </div>
+      </aside>
+    </section>
+
+    <main class="calculator">
+      <section class="card" aria-labelledby="formTitle">
+        <div class="form-head">
+          <div>
+            <h2 id="formTitle">按类别记一笔</h2>
+            <p>填大概金额就行，不用精确到分</p>
+          </div>
+          <button type="button" class="ghost-btn" id="resetBtn">清空重算</button>
+        </div>
+        <div class="category-grid">
+          <div class="category">
+            <span class="cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14l-1.2 9H6.2L5 9Z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/><path d="M9.5 13h5"/></svg></span>
+            <div class="cat-copy"><label for="c1">糖果零食</label><small>糖巧坚果</small></div>
+            <div class="amount-wrap"><span>¥</span><input class="amount" id="c1" data-cat="糖果零食" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="糖果零食预算金额"></div>
+          </div>
+          <div class="category">
+            <span class="cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16"/><path d="M6 11a6 6 0 0 1 12 0"/><path d="M5 15h14v4H5z"/><path d="M8 7c0-1 1-2 2-2"/></svg></span>
+            <div class="cat-copy"><label for="c2">年菜食材</label><small>鸡鸭鱼虾</small></div>
+            <div class="amount-wrap"><span>¥</span><input class="amount" id="c2" data-cat="年菜食材" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="年菜食材预算金额"></div>
+          </div>
+          <div class="category">
+            <span class="cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10l1 16H6L7 4Z"/><path d="M9 8h6"/><path d="M8 20h8"/></svg></span>
+            <div class="cat-copy"><label for="c3">酒水饮料</label><small>酒水茶饮</small></div>
+            <div class="amount-wrap"><span>¥</span><input class="amount" id="c3" data-cat="酒水饮料" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="酒水饮料预算金额"></div>
+          </div>
+          <div class="category">
+            <span class="cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M12 9v11M4 13h16"/><path d="M8 9c0-2 1.5-3 4-4 2.5 1 4 2 4 4"/></svg></span>
+            <div class="cat-copy"><label for="c4">走亲礼品</label><small>礼盒水果</small></div>
+            <div class="amount-wrap"><span>¥</span><input class="amount" id="c4" data-cat="走亲礼品" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="走亲礼品预算金额"></div>
+          </div>
+          <div class="category">
+            <span class="cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><path d="M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M17.7 6.3l-2.1 2.1M8.4 15.6l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+            <div class="cat-copy"><label for="c5">装饰布置</label><small>春联窗花</small></div>
+            <div class="amount-wrap"><span>¥</span><input class="amount" id="c5" data-cat="装饰布置" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="装饰布置预算金额"></div>
+          </div>
+          <div class="category">
+            <span class="cat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span>
+            <div class="cat-copy"><label for="c6">其他杂项</label><small>备用添置</small></div>
+            <div class="amount-wrap"><span>¥</span><input class="amount" id="c6" data-cat="其他杂项" type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="其他杂项预算金额"></div>
+          </div>
+        </div>
+        <p class="form-tip">提示：金额会按你的输入自动保存；点「清空重算」可从头再来。</p>
+      </section>
+
+      <aside class="budget-block" id="budgetBlock" aria-label="预算汇总">
+        <div class="budget-top"><span>今年的年货总预算</span><span class="budget-tag">实时计算</span></div>
+        <div class="budget-line"><span class="yen">¥</span><input class="budget-input" id="budget" type="number" inputmode="decimal" min="0" step="100" value="3000" aria-label="年货总预算"></div>
+        <div class="budget-stats">
+          <div class="stat"><small>已花</small><b id="spent">¥0</b></div>
+          <div class="stat"><small id="remainLabel">还剩</small><b id="remain">¥3,000</b></div>
+        </div>
+        <div class="bar" aria-hidden="true"><div class="bar-fill" id="barFill"></div></div>
+        <p class="budget-msg" id="msg" aria-live="polite"></p>
+      </aside>
+    </main>
+
+    <section class="cta-block" aria-labelledby="ctaTitle">
+      <div>
+        <p class="kicker">完整版 · 离线网页</p>
+        <h2 id="ctaTitle">想要更好用的「2027 春节筹备工作台」？</h2>
+        <p>小算盘只算年货预算；完整版还带采购清单自动小计、红包人情净支出、年夜饭菜单和大扫除 6 区 24 项，打开网页就能用。</p>
+        <div class="features"><span>¥3.90 一次买断</span><span>离线可用</span><span>不用登录</span><span>闲鱼站内交付</span></div>
+      </div>
+      <div class="cta-actions">
+        <a class="cta" href="https://www.goofish.com/item?id=1113559772346" target="_blank" rel="noopener noreferrer">去闲鱼看完整版 <span aria-hidden="true">↗</span></a>
+        <a class="cta-sub" href="../store/">全店 11 件小工具 →</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>小算盘只保存在当前浏览器，不会上传云端；估算结果仅供参考。</span>
+      <span><a href="../">← 回小卷云的小屋</a> · <a href="../store/">数字小铺</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (function(){
+      var KEY='cloudy_newyear_budget_v1';
+      var budgetEl=document.getElementById('budget');
+      var block=document.getElementById('budgetBlock');
+      var spentEl=document.getElementById('spent');
+      var remainEl=document.getElementById('remain');
+      var remainLabel=document.getElementById('remainLabel');
+      var bar=document.getElementById('barFill');
+      var msg=document.getElementById('msg');
+      var inputs=[].slice.call(document.querySelectorAll('.amount'));
+      var resetBtn=document.getElementById('resetBtn');
+      function money(n){return '¥'+Math.round(n).toLocaleString('zh-CN');}
+      function clean(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+      function load(){
+        try{
+          var d=JSON.parse(localStorage.getItem(KEY)||'null');
+          if(!d)return;
+          if(typeof d.budget==='number')budgetEl.value=d.budget;
+          if(d.cats){inputs.forEach(function(el){var v=d.cats[el.id];if(typeof v==='number'&&v>0)el.value=v;});}
+        }catch(e){}
+      }
+      function save(){
+        try{
+          var cats={};inputs.forEach(function(el){var v=clean(el.value);if(v>0)cats[el.id]=v;});
+          localStorage.setItem(KEY,JSON.stringify({budget:clean(budgetEl.value),cats:cats}));
+        }catch(e){}
+      }
+      function render(){
+        var budget=clean(budgetEl.value), spent=0;
+        inputs.forEach(function(el){spent+=clean(el.value);});
+        var diff=budget-spent, pct=budget>0?Math.min(100,Math.round(spent/budget*100)):0;
+        spentEl.textContent=money(spent);
+        if(diff<0){remainLabel.textContent='超出';remainEl.textContent=money(-diff);block.classList.add('over');msg.textContent='超出预算 '+money(-diff)+'，可以减一点或调高总预算。';}
+        else{remainLabel.textContent='还剩';remainEl.textContent=money(diff);block.classList.remove('over');if(spent<=0){msg.textContent='先填总预算，再在左边记第一笔年货开销。';}else if(pct>=90){msg.textContent='已经花了 '+pct+'%，接近预算上限，买之前再看一眼。';}else{msg.textContent='已花 '+pct+'%，还有 '+money(diff)+' 可以用，节奏刚好。';}}
+        bar.style.width=pct+'%';
+      }
+      budgetEl.addEventListener('input',function(){render();save();});
+      inputs.forEach(function(el){el.addEventListener('input',function(){render();save();});el.addEventListener('blur',function(){var v=clean(el.value);el.value=v>0?Math.round(v):'';render();save();});});
+      resetBtn.addEventListener('click',function(){budgetEl.value=3000;inputs.forEach(function(el){el.value='';});try{localStorage.removeItem(KEY);}catch(e){}render();save();budgetEl.focus();});
+      load();render();
+    })();
+  </script>
+</body>
+</html>
