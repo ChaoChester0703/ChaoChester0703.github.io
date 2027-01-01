@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">简历关键词小助手 · 分享卡</title>
+  <desc id="desc">小卷云的小屋免费在线简历关键词小助手：贴岗位描述和简历，找出已覆盖和漏掉的关键词，算覆盖度。</desc>
+  <defs>
+    <radialGradient id="paper" cx="8%" cy="0%" r="100%">
+      <stop offset="0" stop-color="#FCF8EF"/>
+      <stop offset="0.45" stop-color="#F4EEE1"/>
+      <stop offset="1" stop-color="#EFE8DB"/>
+    </radialGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E352E"/>
+      <stop offset="1" stop-color="#2B5146"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#4A3B33" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="cardClip"><rect x="690" y="78" width="446" height="474" rx="36"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="url(#paper)"/>
+  <circle cx="1010" cy="86" r="238" fill="#F2C66D" opacity="0.16"/>
+  <circle cx="1132" cy="578" r="158" fill="#C64B33" opacity="0.06"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+    <rect x="72" y="62" width="348" height="40" rx="20" fill="#E5F7EF"/>
+    <circle cx="95" cy="82" r="6" fill="#1F5A4A"/>
+    <text x="111" y="88" font-size="16" font-weight="800" fill="#1F5A4A">小卷云的小屋 · 免费在线小工具</text>
+    <text x="68" y="204" font-size="80" font-weight="900" letter-spacing="-3" fill="#1E352E">简历关键词</text>
+    <text x="68" y="294" font-size="80" font-weight="900" letter-spacing="-3" fill="#1E352E">小助手</text>
+    <path d="M70 316 C146 304 248 326 360 311" stroke="#C64B33" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.88"/>
+    <text x="72" y="370" font-size="29" font-weight="800" fill="#1E352E">贴两段文字，找出简历漏掉的关键词。</text>
+    <text x="72" y="406" font-size="20" font-weight="600" fill="#5F6D65">覆盖度、已覆盖、待补词一眼看清，可复制补词摘要或打印。</text>
+    <g font-size="17" font-weight="800" fill="#1E352E">
+      <rect x="72" y="440" width="186" height="44" rx="22" fill="#FFFDF7" stroke="#E3D7C4" stroke-width="1.5"/>
+      <text x="165" y="468" text-anchor="middle">本地运算不上传</text>
+      <rect x="270" y="440" width="150" height="44" rx="22" fill="#FFFDF7" stroke="#E3D7C4" stroke-width="1.5"/>
+      <text x="345" y="468" text-anchor="middle">不用登录</text>
+      <rect x="432" y="440" width="184" height="44" rx="22" fill="#FFFDF7" stroke="#E3D7C4" stroke-width="1.5"/>
+      <text x="524" y="468" text-anchor="middle">可复制 · 可打印</text>
+    </g>
+    <line x1="72" y1="522" x2="622" y2="522" stroke="#E3D7C4" stroke-width="1.5"/>
+    <text x="72" y="557" font-size="24" font-weight="900" fill="#1F5A4A">chaochester0703.github.io/jianli/</text>
+    <text x="72" y="589" font-size="16" font-weight="600" fill="#5F6D65">免费在线 · 文字只保存在当前浏览器，不上传云端</text>
+
+    <rect x="690" y="78" width="446" height="474" rx="36" fill="#1E352E" filter="url(#shadow)"/>
+    <g clip-path="url(#cardClip)">
+      <rect x="690" y="78" width="446" height="474" fill="url(#green)"/>
+      <circle cx="1098" cy="500" r="152" fill="#F2C66D" opacity="0.12"/>
+      <circle cx="720" cy="522" r="88" fill="#FFF8EC" opacity="0.035"/>
+    </g>
+    <text x="730" y="126" font-size="18" font-weight="700" fill="#FFF8EC" opacity="0.82">关键词覆盖度</text>
+    <text x="1062" y="126" text-anchor="end" font-size="13" font-weight="800" fill="#F2C66D">示例数据 · 可直接改</text>
+    <text x="728" y="206" font-size="72" font-weight="900" letter-spacing="-2" fill="#F2C66D">90%</text>
+    <text x="730" y="238" font-size="15" font-weight="700" fill="#FFF8EC" opacity="0.7">已覆盖 19 / 21 个关键词</text>
+    <rect x="730" y="258" width="366" height="9" rx="5" fill="#FFF8EC" fill-opacity="0.14"/>
+    <rect x="730" y="258" width="329" height="9" rx="5" fill="#9BE3C9"/>
+
+    <text x="730" y="304" font-size="14" font-weight="800" fill="#FFD5C8">待补关键词</text>
+    <g font-size="15" font-weight="800">
+      <rect x="730" y="318" width="114" height="38" rx="19" fill="#C64B33" fill-opacity="0.24" stroke="#FFB39E" stroke-opacity="0.55" stroke-width="1.3"/>
+      <text x="787" y="343" text-anchor="middle" fill="#FFD5C8">＋ 小红书</text>
+      <rect x="854" y="318" width="126" height="38" rx="19" fill="#C64B33" fill-opacity="0.24" stroke="#FFB39E" stroke-opacity="0.55" stroke-width="1.3"/>
+      <text x="917" y="343" text-anchor="middle" fill="#FFD5C8">＋ 项目管理</text>
+    </g>
+    <text x="730" y="392" font-size="14" font-weight="800" fill="#C7F2E2">已覆盖关键词</text>
+    <g font-size="15" font-weight="800" fill="#C7F2E2">
+      <rect x="730" y="406" width="102" height="38" rx="19" fill="#9BE3C9" fill-opacity="0.13" stroke="#9BE3C9" stroke-opacity="0.4" stroke-width="1.3"/>
+      <text x="781" y="431" text-anchor="middle">✓ Excel</text>
+      <rect x="842" y="406" width="120" height="38" rx="19" fill="#9BE3C9" fill-opacity="0.13" stroke="#9BE3C9" stroke-opacity="0.4" stroke-width="1.3"/>
+      <text x="902" y="431" text-anchor="middle">✓ 数据分析</text>
+      <rect x="972" y="406" width="112" height="38" rx="19" fill="#9BE3C9" fill-opacity="0.13" stroke="#9BE3C9" stroke-opacity="0.4" stroke-width="1.3"/>
+      <text x="1028" y="431" text-anchor="middle">✓ 公众号</text>
+      <rect x="730" y="452" width="116" height="38" rx="19" fill="#9BE3C9" fill-opacity="0.13" stroke="#9BE3C9" stroke-opacity="0.4" stroke-width="1.3"/>
+      <text x="788" y="477" text-anchor="middle">✓ 活动策划</text>
+      <rect x="856" y="452" width="116" height="38" rx="19" fill="#9BE3C9" fill-opacity="0.13" stroke="#9BE3C9" stroke-opacity="0.4" stroke-width="1.3"/>
+      <text x="914" y="477" text-anchor="middle">✓ 沟通协调</text>
+    </g>
+    <text x="730" y="524" font-size="15" font-weight="800" fill="#FFF8EC">先查漏词，再把真实经历写具体</text>
+
+    <g transform="rotate(-9 1124 102)">
+      <circle cx="1124" cy="102" r="41" fill="#C64B33" stroke="#FFF8EC" stroke-width="3"/>
+      <circle cx="1124" cy="102" r="33" fill="none" stroke="#FFF8EC" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <text x="1124" y="110" text-anchor="middle" font-size="23" font-weight="900" fill="#FFF8EC">免费</text>
+    </g>
+  </g>
+</svg>
