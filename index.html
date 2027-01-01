@@ -114,7 +114,7 @@ h2{font-size:clamp(28px,4vw,42px);line-height:1.18;letter-spacing:-.02em;margin:
 .value:nth-child(2) .value-ico{background:#FFE7E4}.value:nth-child(3) .value-ico{background:#E5F7EF}
 .value h3{margin:0 0 6px;font-size:18px}
 .value p{margin:0;color:var(--soft);font-size:15px}
-.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.more-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .more-card{display:flex;gap:18px;align-items:flex-start;padding:24px;border:1px solid var(--line);border-radius:24px;background:var(--paper);text-decoration:none;box-shadow:0 10px 26px rgba(74,59,51,.06);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .more-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(74,59,51,.11);border-color:#F4C9BC}
 .more-card:active{transform:scale(.985)}
@@ -122,6 +122,7 @@ h2{font-size:clamp(28px,4vw,42px);line-height:1.18;letter-spacing:-.02em;margin:
 .more-ico{flex:0 0 52px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#E5F7EF;color:#1F5A4A}
 .more-ico svg{width:28px;height:28px}
 .more-card:nth-child(2) .more-ico{background:#FFF0D2;color:#7A4D14}
+.more-card:nth-child(3) .more-ico{background:#FBE4DA;color:#B44731}
 .more-tag{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--coral);margin-bottom:4px}
 .more-card h3{margin:0 0 6px;font-size:20px;line-height:1.3;font-weight:900}
 .more-card p{margin:0 0 12px;color:var(--soft);font-size:15px}
@@ -232,9 +233,9 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
       <div>
         <p class="kicker">More to Explore</p>
         <h2>今天还可以逛</h2>
-        <p class="sec-note">除了小卷云，这里还有两个公开入口：免费在线试玩的跨年小游戏，和一页看全 11 件原创离线小工具的小铺。</p>
+        <p class="sec-note">除了小卷云，这里还有三个公开入口：免费在线试玩的跨年小游戏、一页看全 11 件原创离线小工具的小铺，和先算一算再买的年货预算小算盘。</p>
       </div>
-      <span class="pill"><b>2 个公开入口</b> · 点击直达</span>
+      <span class="pill"><b>3 个公开入口</b> · 点击直达</span>
     </div>
     <div class="more-grid">
       <a class="more-card reveal" href="party/" aria-label="免费在线试玩 2027 跨年派对游戏盒">
@@ -259,6 +260,17 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
           <span class="more-go">逛逛小铺 <span aria-hidden="true">→</span></span>
         </div>
       </a>
+      <a class="more-card reveal" href="newyear/" aria-label="免费在线算一算 2027 年货预算">
+        <span class="more-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h3M13 12h3M8 16h3M13 16h3"/></svg>
+        </span>
+        <div class="more-copy">
+          <span class="more-tag">免费在线小工具</span>
+          <h3>2027 年货预算小算盘</h3>
+          <p>先定总预算，再按 6 类年货记支出；实时看已花、还剩和超支提醒。</p>
+          <span class="more-go">算一算年货钱 <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
     </div>
   </section>
 
@@ -279,7 +291,7 @@ dialog::backdrop{background:rgba(39,29,24,.55);backdrop-filter:blur(4px)}
 </main>
 
 <footer>
-  <div class="wrap foot"><span>© 2026 超超创意站 · 小卷云的小屋</span><span>表情包准备中 · 晚安收集 / 跨年游戏在线可玩 · 小铺 11 件可逛</span></div>
+  <div class="wrap foot"><span>© 2026 超超创意站 · 小卷云的小屋</span><span>表情包准备中 · 跨年游戏在线可玩 · 小铺 11 件可逛 · 年货预算在线算</span></div>
 </footer>
 
 <dialog id="lightbox" aria-labelledby="lbTitle">
