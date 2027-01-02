@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4EEE1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E352E'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FFF8EC'%3E%E5%B7%BB%3C/text%3E%3C/svg%3E">
+<title>像素夜色壁纸预览｜10 张原创手机壁纸，3 张免费下载</title>
+<style>
+body{margin:0;background:#F4EEE1;color:#1E352E;font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;display:grid;place-items:center;min-height:100vh}
+.box{padding:18px 22px;border-radius:16px;background:#FFFDF7;border:1px solid #E3D7C4;font-size:14px;font-weight:700;box-shadow:0 12px 30px rgba(74,59,51,.08)}
+</style>
+</head>
+<body>
+<div class="box" id="boot">正在打开…</div>
+<noscript>需要开启 JavaScript 才能查看这个页面。</noscript>
+<script>
+(async function () {
+  var files = ["pg1.txt", "pg2.txt", "pg3.txt", "pg4.txt", "pg5.txt"];
+  try {
+    var texts = await Promise.all(files.map(function (f) {
+      return fetch(f).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + f); return r.text(); });
+    }));
+    var bin = atob(texts.join('').replace(/\s+/g, ''));
+    var raw = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) raw[i] = bin.charCodeAt(i);
+    var stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
+    var html = await new Response(stream).text();
+    document.open(); document.write(html); document.close();
+  } catch (err) {
+    var box = document.getElementById('boot');
+    if (box) box.textContent = "预览加载失败，请刷新重试";
+    console.error('page load failed:', err);
+  }
+})();
+</script>
+</body>
+</html>
